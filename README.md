@@ -52,50 +52,61 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/AirportApp">✈️ AirportApp</a></h3>
-      <p>Airport management application built with C# and .NET.</p>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/AirportApp?style=flat-square&label=updated" />
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/EMLarco/Ludivo">Ludivo</a></h3>
+      <sub>C# / .NET project.</sub>
+      <br/><br/>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+      </p>
+      <a href="https://github.com/EMLarco/Ludivo"><img src="https://img.shields.io/badge/View_repository-2F81F7?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/SakilaApp">🎬 SakilaApp</a></h3>
-      <p>C# application working on the Sakila sample database (MySQL).</p>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/SakilaApp?style=flat-square&label=updated" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/GestorInventario">📦 GestorInventario</a></h3>
-      <p>Inventory management system written in Java.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/GestorInventario?style=flat-square&label=updated" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/LifeScore">💡 LifeScore</a></h3>
-      <p>Web application built with JavaScript.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/LifeScore?style=flat-square&label=updated" />
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/EMLarco/SakilaApp">SakilaApp</a></h3>
+      <sub>ASP.NET Core MVC app for managing the Sakila DVD rental database, with EF Core, PostgreSQL, ASP.NET Core Identity and Google sign-in.</sub>
+      <br/><br/>
+      <p>
+        <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <a href="https://github.com/EMLarco/SakilaApp"><img src="https://img.shields.io/badge/View_repository-2F81F7?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <br/><br/>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/weather-dashboard">🌦️ Weather Dashboard</a></h3>
-      <p>Weather dashboard web app built with JavaScript.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/weather-dashboard?style=flat-square&label=updated" />
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/EMLarco/LifeScore">LifeScore</a></h3>
+      <sub>Gamified habit-tracking PWA that turns daily routines into an RPG with XP, levels, streaks, achievements, friend challenges, leaderboards and an AI assistant.</sub>
+      <br/><br/>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+      </p>
+      <a href="https://github.com/EMLarco/LifeScore"><img src="https://img.shields.io/badge/View_repository-2F81F7?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EMLarco/Py1-G3-ASO">🖧 Proxmox Network Services</a></h3>
-      <p>DHCP, DNS, Web and FTP services on virtualized infrastructure with Proxmox VE.</p>
-      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-      <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
-      <img src="https://img.shields.io/github/last-commit/EMLarco/Py1-G3-ASO?style=flat-square&label=updated" />
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/EMLarco/weather-dashboard">Weather Dashboard</a></h3>
+      <sub>Single-page weather app with city search, current conditions, forecasts from the OpenWeatherMap API and an interactive world map.</sub>
+      <br/><br/>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Lit-324FFF?style=flat-square&logo=lit&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+      </p>
+      <a href="https://github.com/EMLarco/weather-dashboard"><img src="https://img.shields.io/badge/View_repository-2F81F7?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <br/><br/>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/EMLarco?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
