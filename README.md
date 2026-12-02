@@ -6,7 +6,7 @@
 <!-- ===== TYPING TEXT ===== -->
 <p align="center">
   <a href="https://github.com/EMLarco">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi!+I'm+Esteban+Larco;IT+Engineering+Student+at+ESPE;Web+Development+-+C%23+-+Java;Networking+and+Servers+with+Proxmox" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+Esteban+Larco;IT+Engineering+Student+at+ESPE;Web+Development+-+C%23+-+Java;Networking+and+Servers+with+Proxmox" alt="Typing SVG" />
   </a>
 </p>
 
@@ -48,37 +48,66 @@
 
 ---
 
-<!--
-  IMPORTANTE: reemplaza "github-readme-stats-emlarco.vercel.app" por la URL
-  que te dé Vercel al desplegar tu propio fork de github-readme-stats.
--->
-
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/EMLarco/AirportApp"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=AirportApp&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/EMLarco/SakilaApp"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=SakilaApp&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/EMLarco/GestorInventario"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=GestorInventario&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/EMLarco/LifeScore"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=LifeScore&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/EMLarco/weather-dashboard"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=weather-dashboard&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/EMLarco/Py1-G3-ASO"><img src="https://github-readme-stats-emlarco.vercel.app/api/pin/?username=EMLarco&repo=Py1-G3-ASO&theme=tokyonight&hide_border=true" /></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/AirportApp">✈️ AirportApp</a></h3>
+      <p>Airport management application built with C# and .NET.</p>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/AirportApp?style=flat-square&label=updated" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/SakilaApp">🎬 SakilaApp</a></h3>
+      <p>C# application working on the Sakila sample database (MySQL).</p>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/SakilaApp?style=flat-square&label=updated" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/GestorInventario">📦 GestorInventario</a></h3>
+      <p>Inventory management system written in Java.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/GestorInventario?style=flat-square&label=updated" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/LifeScore">💡 LifeScore</a></h3>
+      <p>Web application built with JavaScript.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/LifeScore?style=flat-square&label=updated" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/weather-dashboard">🌦️ Weather Dashboard</a></h3>
+      <p>Weather dashboard web app built with JavaScript.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/weather-dashboard?style=flat-square&label=updated" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMLarco/Py1-G3-ASO">🖧 Proxmox Network Services</a></h3>
+      <p>DHCP, DNS, Web and FTP services on virtualized infrastructure with Proxmox VE.</p>
+      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
+      <img src="https://img.shields.io/github/last-commit/EMLarco/Py1-G3-ASO?style=flat-square&label=updated" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## GitHub Stats
 
+<!-- Se adapta solo al tema claro/oscuro de GitHub, con fondo transparente -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats-emlarco.vercel.app/api?username=EMLarco&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats-emlarco.vercel.app/api/top-langs/?username=EMLarco&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EMLarco&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EMLarco&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EMLarco&hide_border=true&background=00000000&stroke=30363D&ring=2F81F7&fire=2F81F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=2F81F7&sideLabels=8B949E&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=EMLarco&hide_border=true&background=00000000&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76" />
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=EMLarco&hide_border=true&background=00000000&stroke=30363D&ring=2F81F7&fire=2F81F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=2F81F7&sideLabels=8B949E&dates=8B949E" />
+  </picture>
 </p>
 
 ## Contributions
